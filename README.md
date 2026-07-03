@@ -3,7 +3,17 @@ Junior game developer and gameplay programmer with 2+ years in Unity and Unreal 
 Find me on [LinkedIn](https://linkedin.com/in/eren-ozcann), [GitHub](https://github.com/Eren-Ozcan), or check out the work below.
 
 ## Projects
-- [Cosmic Rumble](https://github.com/Eren-Ozcan) - 2D turn-based shooter in Unity/C# with planet-based gravity, destructible terrain, projectile physics (wind + gravity), a modular OOP skill/ability system, and an action-queued combat loop. Optimized with object pooling and efficient collision detection.
+- [Cosmic Rumble](https://github.com/Eren-Ozcan/CosmicRumble) - 2D turn-based shooter in Unity/C# with planet-based gravity, destructible terrain, projectile physics (wind + gravity), a modular OOP skill/ability system, and an action-queued combat loop. Optimized with object pooling and efficient collision detection.
+- [Otopark Otomasyon Sistemi](https://github.com/Eren-Ozcan/otopark_Otomasyon) - Flask-based parking management platform with an admin CRUD panel (customers, vehicles, entry/exit logs, subscriptions, payments), a plate-lookup self-service customer portal, Scrypt password hashing, and Fernet-encrypted data at rest.
+- [Kulüp Yönetim Sistemi](https://github.com/Eren-Ozcan/kulup-yonetim-sistemi) - Web app for managing student club events, members, and budgets; Flask backend with role-based auth (admin/member), PostgreSQL, containerized with Docker for deployment on Google Cloud.
+- [Glass Company Web App](https://github.com/Eren-Ozcan/web) - React + Express showcase site for a glass manufacturing company, with a Node/Express API and deployment on Railway.
+- [Yurt Giriş Sistemi](https://github.com/Eren-Ozcan/yurtgiris) - WinForms (C#) desktop app for managing dormitory check-in/check-out and department records.
+- [Portfolio](https://github.com/Eren-Ozcan/portfolio) - This developer portfolio — static HTML/CSS/JS, no framework, styled after cobanov.dev's minimalist/monospace look, deployed on Cloudflare Pages.
+
+## Practice & Coursework
+- [KOU Yapay Zeka Kulübü Ödevleri](https://github.com/Eren-Ozcan/KOUAI_YapayZeka_Python) - Python assignments from Kocaeli University's AI Club coursework.
+- [KampIntro](https://github.com/Eren-Ozcan/KampIntro) - C# fundamentals practice: classes, value/reference types, loops, and methods from an intro bootcamp.
+- [svelte-calender-app](https://github.com/Eren-Ozcan/svelte-calender-app) - Early exploration of a Svelte-based calendar app, started from the official Svelte template.
 
 ## Experience
 - **VR Developer** @ Etki-Academy (Apr 2023 – present) - Meta Quest 2 experiences in Unreal Engine; VR interaction systems, hand tracking, and controller input, with real-time performance tuning to hold frame rates and cut motion sickness.
@@ -13,7 +23,8 @@ Find me on [LinkedIn](https://linkedin.com/in/eren-ozcann), [GitHub](https://git
 
 ## Tech Stack
 - **Game Dev:** Unity, Unreal Engine, Gameplay Programming, Physics Simulation, VR, Performance Optimization
-- **Languages:** C#, C++, Python, ABAP
+- **Web:** React, Node.js/Express, Flask, Svelte, PostgreSQL, HTML/CSS/JS
+- **Languages:** C#, C++, Python, JavaScript/TypeScript, ABAP
 - **Tools:** Git, Visual Studio, Docker, Kubernetes, AWS, Google Cloud
 - **Core:** OOP, System Architecture, Turn-Based Combat, Real-Time Rendering, Game Physics
 
