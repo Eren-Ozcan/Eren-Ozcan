@@ -24,7 +24,7 @@ Find me on [LinkedIn](https://linkedin.com/in/eren-ozcann), [GitHub](https://git
 - [svelte-calendar-app](https://github.com/Eren-Ozcan/svelte-calendar-app) - Early exploration of a Svelte-based calendar app, started from the official Svelte template.
 
 ## Experience
-- **VR Developer** @ Etki-Academy (Apr 2023 – present) - Meta Quest 2 experiences in Unreal Engine; VR interaction systems, hand tracking, and controller input, with real-time performance tuning to hold frame rates and cut motion sickness.
+- **VR Developer** @ Etki-Academy (Apr 2023 – Apr 2025) - Built Meta Quest 2 experiences in Unreal Engine; VR interaction systems, hand tracking, and controller input, with real-time performance tuning to hold frame rates and cut motion sickness.
 - **SAP ABAP Intern** @ Safir Yazılım (Feb 2025 – Jun 2025) - ERP development and business process automation; debugging ABAP code and documenting technical specs for enterprise applications.
 - **Cloud Engineering Intern** @ BLC Communication (Aug 2023 – Sep 2023) - AWS and Google Cloud infrastructure, CI/CD pipelines, Docker/Kubernetes microservices, and cloud cost optimization.
 - **Software Development Intern** @ Kocaeli University (Aug 2022 – Sep 2022) - Internal tools in C#/.NET; system analysis, bug fixing, and backend/database work.
