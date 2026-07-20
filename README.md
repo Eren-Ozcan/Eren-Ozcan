@@ -18,11 +18,6 @@ Find me on [LinkedIn](https://linkedin.com/in/eren-ozcann), [GitHub](https://git
 - [Yurt Giriş Sistemi](https://github.com/Eren-Ozcan/yurtgiris) - WinForms (C#) desktop app for managing dormitory check-in/check-out and department records.
 - [Portfolio](https://github.com/Eren-Ozcan/portfolio) - This developer portfolio — static HTML/CSS/JS, no framework, styled after cobanov.dev's minimalist/monospace look, deployed on Cloudflare Pages.
 
-## Practice & Coursework
-- [KOU Yapay Zeka Kulübü Ödevleri](https://github.com/Eren-Ozcan/KOUAI_YapayZeka_Python) - Python assignments from Kocaeli University's AI Club coursework.
-- [KampIntro](https://github.com/Eren-Ozcan/KampIntro) - C# fundamentals practice: classes, value/reference types, loops, and methods from an intro bootcamp.
-- [svelte-calendar-app](https://github.com/Eren-Ozcan/svelte-calendar-app) - Early exploration of a Svelte-based calendar app, started from the official Svelte template.
-
 ## Experience
 - **VR Developer** @ Etki-Academy (Apr 2023 – Apr 2025) - Built Meta Quest 2 experiences in Unreal Engine; VR interaction systems, hand tracking, and controller input, with real-time performance tuning to hold frame rates and cut motion sickness.
 - **SAP ABAP Intern** @ Safir Yazılım (Feb 2025 – Jun 2025) - ERP development and business process automation; debugging ABAP code and documenting technical specs for enterprise applications.
