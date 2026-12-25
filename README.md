@@ -24,9 +24,9 @@ Find me on [LinkedIn](https://linkedin.com/in/eren-ozcann), [GitHub](https://git
 
 ### Prototypes
 - [Arrow Crack](https://github.com/Eren-Ozcan/arrow-crack) - Tap-only arrow puzzle. [Play in the browser](https://eren-ozcan.github.io/arrow-crack/)
-- [Lightwake](https://github.com/Eren-Ozcan/lightwake) - Echolocation puzzle you play by ear. TypeScript.
-- [Quizei](https://github.com/Eren-Ozcan/Quizei) - Trivia arena of absurd but true facts, every question sourced. Vite + TypeScript.
-- [God's Tear](https://github.com/Eren-Ozcan/gods-tear) - Picnic tower defence where toy soldiers guard a loaf of bread from ants. HTML5 canvas.
+- [Lightwake](https://github.com/Eren-Ozcan/lightwake) - Echolocation puzzle you play by ear. TypeScript. [Play in the browser](https://eren-ozcan.github.io/lightwake/)
+- [Quizei](https://github.com/Eren-Ozcan/Quizei) - Trivia arena of absurd but true facts, every question sourced. Vite + TypeScript. [Play in the browser](https://eren-ozcan.github.io/Quizei/)
+- [God's Tear](https://github.com/Eren-Ozcan/gods-tear) - Picnic tower defence where toy soldiers guard a loaf of bread from ants. HTML5 canvas. [Play in the browser](https://eren-ozcan.github.io/gods-tear/)
 - [Mind the Crack](https://github.com/Eren-Ozcan/mind-the-crack) - One-thumb timing game on a sidewalk. Unity 6.
 - [Dleverse](https://github.com/Eren-Ozcan/dleverse) - Daily guessing game across 49 subjects. Expo / React Native.
 
